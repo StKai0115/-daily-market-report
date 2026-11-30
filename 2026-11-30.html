@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台股每日籌碼報告 2026-11-30</title>
+<style>
+:root {
+  --bg: #f6f7f9; --card: #ffffff; --text: #1f2328; --muted: #656d76;
+  --border: #d8dee4; --head: #eef1f4; --up: #d1242f; --down: #1a7f37;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8d96a0;
+    --border: #30363d; --head: #1f252d; --up: #ff6b6b; --down: #3fb950;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 16px; background: var(--bg); color: var(--text);
+  font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  font-size: 14px; line-height: 1.5;
+}
+main { max-width: 1100px; margin: 0 auto; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+.subtitle { color: var(--muted); margin: 0 0 16px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+nav a {
+  color: var(--text); text-decoration: none; background: var(--card);
+  border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; font-size: 13px;
+}
+section {
+  background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+  padding: 12px 16px; margin-bottom: 16px;
+}
+h2 { font-size: 17px; margin: 0 0 8px; }
+.note { color: var(--muted); font-size: 12px; margin: 0 0 8px; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; white-space: nowrap; }
+th, td { padding: 6px 10px; border-bottom: 1px solid var(--border); }
+th { background: var(--head); font-weight: 600; text-align: left; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.up { color: var(--up); }
+td.down { color: var(--down); }
+tbody tr:hover { background: var(--head); }
+</style>
+</head>
+<body>
+<main>
+<p class="subtitle"><a href="index.html" style="color: inherit">← 所有報告</a></p>
+<h1>台股每日籌碼報告 2026-11-30</h1>
+<p class="subtitle">資料來源：FinMind（上市＋上櫃普通股；外資含外資自營商）｜紅色為買超／上漲，綠色為賣超／下跌</p>
+<nav><a href="#overview">全市場總覽</a><a href="#futures">期貨選擇權籌碼</a><a href="#events">未來 7 天重大事件</a><a href="#foreign_buy">外資買超排行</a><a href="#foreign_sell">外資賣超排行</a><a href="#trust_buy">投信買超排行</a><a href="#trust_sell">投信賣超排行</a><a href="#sync_buy">外資投信同步買超</a><a href="#foreign_streak">外資連續買超</a><a href="#trust_streak">投信連續買超</a><a href="#industry">產業別法人淨買賣</a><a href="#etf">高股息 ETF 法人買賣超</a><a href="#margin_up">融資增加排行</a><a href="#margin_down">融資減少排行</a><a href="#short_up">融券增加排行</a><a href="#holder_up">千張大戶持股增加</a><a href="#holder_down">千張大戶持股減少</a></nav>
+<section id="overview">
+<h2>全市場總覽</h2>
+<p class="note">統計範圍為上市櫃普通股，金額以個股收盤價估算</p>
+<div class="table-wrap"><table><thead><tr>
+<th>法人</th>
+<th class="num">買賣超(張)</th>
+<th class="num">估計金額(億)</th>
+</tr></thead><tbody>
+<tr><td>外資</td><td class="num up">+225,374</td><td class="num up">+330.06</td></tr>
+<tr><td>投信</td><td class="num up">+45,827</td><td class="num up">+148.78</td></tr>
+<tr><td>自營商</td><td class="num up">+18,560</td><td class="num up">+31.75</td></tr>
+<tr><td>合計</td><td class="num up">+289,761</td><td class="num up">+510.59</td></tr>
+</tbody></table></div></section>
+<section id="futures">
+<h2>期貨選擇權籌碼</h2>
+<p class="note">選擇權未平倉 Put/Call Ratio：60.44%（前一交易日 53.28%）；淨未平倉＝多方－空方，正數偏多、負數偏空</p>
+<div class="table-wrap"><table><thead><tr>
+<th>項目</th>
+<th class="num">淨未平倉(口)</th>
+<th class="num">日增減(口)</th>
+<th class="num">多方未平倉(口)</th>
+<th class="num">空方未平倉(口)</th>
+</tr></thead><tbody>
+<tr><td>外資台指期</td><td class="num down">-109,983</td><td class="num down">-2,480</td><td class="num">8,387</td><td class="num">118,370</td></tr>
+<tr><td>投信台指期</td><td class="num up">+106,160</td><td class="num up">+1,805</td><td class="num">109,232</td><td class="num">3,072</td></tr>
+<tr><td>自營商台指期</td><td class="num down">-3,947</td><td class="num down">-381</td><td class="num">2,262</td><td class="num">6,209</td></tr>
+<tr><td>外資台指買權</td><td class="num up">+14,382</td><td class="num up">+1,366</td><td class="num">36,511</td><td class="num">22,129</td></tr>
+<tr><td>外資台指賣權</td><td class="num up">+1,777</td><td class="num down">-1,884</td><td class="num">16,372</td><td class="num">14,595</td></tr>
+</tbody></table></div></section>
+<section id="events">
+<h2>未來 7 天重大事件</h2>
+<p class="note">時間皆為台灣時間（已依美國夏令／冬令時間換算）；財報日期可能因公司調整而變動</p>
+<div class="table-wrap"><table><thead><tr>
+<th>日期</th>
+<th>台灣時間</th>
+<th>事件</th>
+<th>重要性</th>
+<th>備註</th>
+</tr></thead><tbody>
+<tr><td>12/04（五）</td><td>21:30</td><td>非農就業報告</td><td>⭐⭐⭐</td><td>-</td></tr>
+</tbody></table></div></section>
+<section id="foreign_buy">
+<h2>外資買超排行（前 20 名）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th>產業</th>
+<th>市場</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th class="num">買賣超(張)</th>
+<th class="num">金額(億)</th>
+<th class="num">佔成交量</th>
+<th class="num">連買天數</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2618</td><td>長榮航</td><td>航運業</td><td>上市</td><td class="num">49.95</td><td class="num up">+9.90%</td><td class="num up">+25,604</td><td class="num up">+12.79</td><td class="num">22.94%</td><td class="num">1</td></tr>
+<tr><td class="num">2</td><td>2882</td><td>國泰金</td><td>金融保險</td><td>上市</td><td class="num">104.50</td><td class="num up">+2.45%</td><td class="num up">+24,854</td><td class="num up">+25.97</td><td class="num">29.51%</td><td class="num">7</td></tr>
+<tr><td class="num">3</td><td>3481</td><td>群創</td><td>光電業</td><td>上市</td><td class="num">35.45</td><td class="num up">+8.91%</td><td class="num up">+22,983</td><td class="num up">+8.15</td><td class="num">18.81%</td><td class="num">3</td></tr>
+<tr><td class="num">4</td><td>2002</td><td>中鋼</td><td>鋼鐵工業</td><td>上市</td><td class="num">18.45</td><td class="num up">+6.96%</td><td class="num up">+22,133</td><td class="num up">+4.08</td><td class="num">33.35%</td><td class="num">3</td></tr>
+<tr><td class="num">5</td><td>2603</td><td>長榮</td><td>航運業</td><td>上市</td><td class="num">254.50</td><td class="num up">+2.21%</td><td class="num up">+20,911</td><td class="num up">+53.22</td><td class="num">52.94%</td><td class="num">7</td></tr>
+<tr><td class="num">6</td><td>2880</td><td>華南金</td><td>金融保險</td><td>上市</td><td class="num">45.30</td><td class="num up">+7.47%</td><td class="num up">+16,348</td><td class="num up">+7.41</td><td class="num">39.62%</td><td class="num">3</td></tr>
+<tr><td class="num">7</td><td>2891</td><td>中信金</td><td>金融保險</td><td>上市</td><td class="num">68.80</td><td class="num down">-0.15%</td><td class="num up">+14,796</td><td class="num up">+10.18</td><td class="num">14.22%</td><td class="num">3</td></tr>
+<tr><td class="num">8</td><td>2409</td><td>友達</td><td>光電業</td><td>上市</td><td class="num">26.20</td><td class="num up">+5.22%</td><td class="num up">+14,134</td><td class="num up">+3.70</td><td class="num">12.97%</td><td class="num">1</td></tr>
+<tr><td class="num">9</td><td>2887</td><td>台新新光金</td><td>金融保險</td><td>上市</td><td class="num">34.80</td><td class="num up">+0.29%</td><td class="num up">+12,448</td><td class="num up">+4.33</td><td class="num">9.40%</td><td class="num">3</td></tr>
+<tr><td class="num">10</td><td>2303</td><td>聯電</td><td>半導體業</td><td>上市</td><td class="num">91.60</td><td class="num up">+4.69%</td><td class="num up">+12,242</td><td class="num up">+11.21</td><td class="num">7.50%</td><td class="num">1</td></tr>
+<tr><td class="num">11</td><td>1802</td><td>台玻</td><td>玻璃陶瓷</td><td>上市</td><td class="num">62.00</td><td class="num up">+9.93%</td><td class="num up">+11,697</td><td class="num up">+7.25</td><td class="num">5.44%</td><td class="num">1</td></tr>
+<tr><td class="num">12</td><td>6770</td><td>力積電</td><td>半導體業</td><td>上市</td><td class="num">53.70</td><td class="num up">+6.34%</td><td class="num up">+9,985</td><td class="num up">+5.36</td><td class="num">13.35%</td><td class="num">1</td></tr>
+<tr><td class="num">13</td><td>2610</td><td>華航</td><td>航運業</td><td>上市</td><td class="num">22.85</td><td class="num up">+5.79%</td><td class="num up">+9,536</td><td class="num up">+2.18</td><td class="num">17.66%</td><td class="num">1</td></tr>
+<tr><td class="num">14</td><td>5876</td><td>上海商銀</td><td>金融保險</td><td>上市</td><td class="num">53.10</td><td class="num up">+6.63%</td><td class="num up">+8,574</td><td class="num up">+4.55</td><td class="num">30.84%</td><td class="num">6</td></tr>
+<tr><td class="num">15</td><td>2408</td><td>南亞科</td><td>半導體業</td><td>上市</td><td class="num">338.50</td><td class="num up">+9.90%</td><td class="num up">+8,206</td><td class="num up">+27.78</td><td class="num">20.05%</td><td class="num">3</td></tr>
+<tr><td class="num">16</td><td>2344</td><td>華邦電</td><td>半導體業</td><td>上市</td><td class="num">114.00</td><td class="num up">+9.62%</td><td class="num up">+8,166</td><td class="num up">+9.31</td><td class="num">7.87%</td><td class="num">3</td></tr>
+<tr><td class="num">17</td><td>1815</td><td>富喬</td><td>電子零組件業</td><td>上櫃</td><td class="num">113.50</td><td class="num up">+9.66%</td><td class="num up">+6,570</td><td class="num up">+7.46</td><td class="num">13.56%</td><td class="num">1</td></tr>
+<tr><td class="num">18</td><td>1301</td><td>台塑</td><td>塑膠工業</td><td>上市</td><td class="num">62.50</td><td class="num up">+3.99%</td><td class="num up">+6,533</td><td class="num up">+4.08</td><td class="num">26.10%</td><td class="num">4</td></tr>
+<tr><td class="num">19</td><td>2885</td><td>元大金</td><td>金融保險</td><td>上市</td><td class="num">64.20</td><td class="num up">+1.58%</td><td class="num up">+6,531</td><td class="num up">+4.19</td><td class="num">8.36%</td><td class="num">1</td></tr>
+<tr><td class="num">20</td><td>2355</td><td>敬鵬</td><td>電子零組件業</td><td>上市</td><td class="num">65.10</td><td class="num up">+9.97%</td><td class="num up">+6,396</td><td class="num up">+4.16</td><td class="num">12.75%</td><td class="num">1</td></tr>
+</tbody></table></div></section>
+<section id="foreign_sell">
+<h2>外資賣超排行（前 20 名）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th>產業</th>
+<th>市場</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th class="num">買賣超(張)</th>
+<th class="num">金額(億)</th>
+<th class="num">佔成交量</th>
+<th class="num">連賣天數</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2890</td><td>永豐金</td><td>金融保險</td><td>上市</td><td class="num">35.20</td><td class="num up">+0.43%</td><td class="num down">-51,165</td><td class="num down">-18.01</td><td class="num">33.16%</td><td class="num">7</td></tr>
+<tr><td class="num">2</td><td>2892</td><td>第一金</td><td>金融保險</td><td>上市</td><td class="num">35.75</td><td class="num up">+0.14%</td><td class="num down">-42,662</td><td class="num down">-15.25</td><td class="num">32.27%</td><td class="num">6</td></tr>
+<tr><td class="num">3</td><td>2886</td><td>兆豐金</td><td>金融保險</td><td>上市</td><td class="num">47.90</td><td class="num up">+1.81%</td><td class="num down">-32,201</td><td class="num down">-15.42</td><td class="num">30.59%</td><td class="num">5</td></tr>
+<tr><td class="num">4</td><td>2615</td><td>萬海</td><td>航運業</td><td>上市</td><td class="num">97.00</td><td class="num down">-2.02%</td><td class="num down">-13,405</td><td class="num down">-13.00</td><td class="num">34.15%</td><td class="num">1</td></tr>
+<tr><td class="num">5</td><td>2324</td><td>仁寶</td><td>電腦及週邊設備業</td><td>上市</td><td class="num">26.95</td><td class="num up">+0.37%</td><td class="num down">-11,036</td><td class="num down">-2.97</td><td class="num">31.76%</td><td class="num">1</td></tr>
+<tr><td class="num">6</td><td>2884</td><td>玉山金</td><td>金融保險</td><td>上市</td><td class="num">39.55</td><td class="num down">-2.35%</td><td class="num down">-10,079</td><td class="num down">-3.99</td><td class="num">14.36%</td><td class="num">1</td></tr>
+<tr><td class="num">7</td><td>2412</td><td>中華電</td><td>通信網路業</td><td>上市</td><td class="num">165.00</td><td class="num down">-0.30%</td><td class="num down">-9,926</td><td class="num down">-16.38</td><td class="num">15.90%</td><td class="num">7</td></tr>
+<tr><td class="num">8</td><td>1216</td><td>統一</td><td>食品工業</td><td>上市</td><td class="num">77.60</td><td class="num down">-0.39%</td><td class="num down">-7,621</td><td class="num down">-5.91</td><td class="num">23.85%</td><td class="num">6</td></tr>
+<tr><td class="num">9</td><td>2834</td><td>臺企銀</td><td>金融保險</td><td>上市</td><td class="num">16.45</td><td class="num up">+0.61%</td><td class="num down">-6,295</td><td class="num down">-1.04</td><td class="num">31.19%</td><td class="num">4</td></tr>
+<tr><td class="num">10</td><td>1102</td><td>亞泥</td><td>水泥工業</td><td>上市</td><td class="num">32.80</td><td class="num down">-1.20%</td><td class="num down">-5,404</td><td class="num down">-1.77</td><td class="num">51.87%</td><td class="num">8</td></tr>
+<tr><td class="num">11</td><td>2301</td><td>光寶科</td><td>電腦及週邊設備業</td><td>上市</td><td class="num">210.50</td><td class="num up">+7.67%</td><td class="num down">-5,233</td><td class="num down">-11.02</td><td class="num">18.30%</td><td class="num">1</td></tr>
+<tr><td class="num">12</td><td>2889</td><td>國票金</td><td>金融保險</td><td>上市</td><td class="num">14.55</td><td class="num down">-1.36%</td><td class="num down">-4,839</td><td class="num down">-0.70</td><td class="num">67.48%</td><td class="num">4</td></tr>
+<tr><td class="num">13</td><td>2812</td><td>台中銀</td><td>金融保險</td><td>上市</td><td class="num">16.05</td><td class="num down">-0.31%</td><td class="num down">-4,339</td><td class="num down">-0.70</td><td class="num">33.53%</td><td class="num">2</td></tr>
+<tr><td class="num">14</td><td>2801</td><td>彰銀</td><td>金融保險</td><td>上市</td><td class="num">25.80</td><td class="num up">+0.98%</td><td class="num down">-4,237</td><td class="num down">-1.09</td><td class="num">10.55%</td><td class="num">1</td></tr>
+<tr><td class="num">15</td><td>2633</td><td>台灣高鐵</td><td>航運業</td><td>上市</td><td class="num">25.35</td><td class="num down">-2.31%</td><td class="num down">-4,021</td><td class="num down">-1.02</td><td class="num">52.95%</td><td class="num">1</td></tr>
+<tr><td class="num">16</td><td>2845</td><td>遠東銀</td><td>金融保險</td><td>上市</td><td class="num">12.10</td><td class="num down">-0.41%</td><td class="num down">-3,871</td><td class="num down">-0.47</td><td class="num">54.45%</td><td class="num">4</td></tr>
+<tr><td class="num">17</td><td>6285</td><td>啟碁</td><td>通信網路業</td><td>上市</td><td class="num">216.00</td><td class="num up">+7.46%</td><td class="num down">-3,757</td><td class="num down">-8.12</td><td class="num">8.75%</td><td class="num">2</td></tr>
+<tr><td class="num">18</td><td>1314</td><td>中石化</td><td>塑膠工業</td><td>上市</td><td class="num">6.79</td><td class="num up">+0.15%</td><td class="num down">-3,442</td><td class="num down">-0.23</td><td class="num">29.38%</td><td class="num">2</td></tr>
+<tr><td class="num">19</td><td>2347</td><td>聯強</td><td>電子通路業</td><td>上市</td><td class="num">73.70</td><td class="num up">+1.52%</td><td class="num down">-3,123</td><td class="num down">-2.30</td><td class="num">27.81%</td><td class="num">1</td></tr>
+<tr><td class="num">20</td><td>1402</td><td>遠東新</td><td>紡織纖維</td><td>上市</td><td class="num">26.20</td><td class="num down">-0.57%</td><td class="num down">-2,774</td><td class="num down">-0.73</td><td class="num">34.03%</td><td class="num">2</td></tr>
+</tbody></table></div></section>
+<section id="trust_buy">
+<h2>投信買超排行（前 20 名）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th>產業</th>
+<th>市場</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th class="num">買賣超(張)</th>
+<th class="num">金額(億)</th>
+<th class="num">佔成交量</th>
+<th class="num">連買天數</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2890</td><td>永豐金</td><td>金融保險</td><td>上市</td><td class="num">35.20</td><td class="num up">+0.43%</td><td class="num up">+38,899</td><td class="num up">+13.69</td><td class="num">25.21%</td><td class="num">6</td></tr>
+<tr><td class="num">2</td><td>2886</td><td>兆豐金</td><td>金融保險</td><td>上市</td><td class="num">47.90</td><td class="num up">+1.81%</td><td class="num up">+38,239</td><td class="num up">+18.32</td><td class="num">36.32%</td><td class="num">7</td></tr>
+<tr><td class="num">3</td><td>2892</td><td>第一金</td><td>金融保險</td><td>上市</td><td class="num">35.75</td><td class="num up">+0.14%</td><td class="num up">+36,881</td><td class="num up">+13.18</td><td class="num">27.89%</td><td class="num">6</td></tr>
+<tr><td class="num">4</td><td>2412</td><td>中華電</td><td>通信網路業</td><td>上市</td><td class="num">165.00</td><td class="num down">-0.30%</td><td class="num up">+21,112</td><td class="num up">+34.83</td><td class="num">33.82%</td><td class="num">9</td></tr>
+<tr><td class="num">5</td><td>2303</td><td>聯電</td><td>半導體業</td><td>上市</td><td class="num">91.60</td><td class="num up">+4.69%</td><td class="num up">+19,267</td><td class="num up">+17.65</td><td class="num">11.80%</td><td class="num">4</td></tr>
+<tr><td class="num">6</td><td>2618</td><td>長榮航</td><td>航運業</td><td>上市</td><td class="num">49.95</td><td class="num up">+9.90%</td><td class="num up">+11,870</td><td class="num up">+5.93</td><td class="num">10.64%</td><td class="num">2</td></tr>
+<tr><td class="num">7</td><td>2301</td><td>光寶科</td><td>電腦及週邊設備業</td><td>上市</td><td class="num">210.50</td><td class="num up">+7.67%</td><td class="num up">+7,648</td><td class="num up">+16.10</td><td class="num">26.74%</td><td class="num">6</td></tr>
+<tr><td class="num">8</td><td>1216</td><td>統一</td><td>食品工業</td><td>上市</td><td class="num">77.60</td><td class="num down">-0.39%</td><td class="num up">+7,031</td><td class="num up">+5.46</td><td class="num">22.01%</td><td class="num">6</td></tr>
+<tr><td class="num">9</td><td>2610</td><td>華航</td><td>航運業</td><td>上市</td><td class="num">22.85</td><td class="num up">+5.79%</td><td class="num up">+6,411</td><td class="num up">+1.46</td><td class="num">11.87%</td><td class="num">2</td></tr>
+<tr><td class="num">10</td><td>1101</td><td>台泥</td><td>水泥工業</td><td>上市</td><td class="num">25.55</td><td class="num up">+2.00%</td><td class="num up">+5,029</td><td class="num up">+1.28</td><td class="num">26.05%</td><td class="num">3</td></tr>
+<tr><td class="num">11</td><td>3711</td><td>日月光投控</td><td>半導體業</td><td>上市</td><td class="num">563.00</td><td class="num up">+9.53%</td><td class="num up">+4,547</td><td class="num up">+25.60</td><td class="num">14.03%</td><td class="num">4</td></tr>
+<tr><td class="num">12</td><td>6285</td><td>啟碁</td><td>通信網路業</td><td>上市</td><td class="num">216.00</td><td class="num up">+7.46%</td><td class="num up">+3,688</td><td class="num up">+7.97</td><td class="num">8.59%</td><td class="num">4</td></tr>
+<tr><td class="num">13</td><td>2347</td><td>聯強</td><td>電子通路業</td><td>上市</td><td class="num">73.70</td><td class="num up">+1.52%</td><td class="num up">+3,353</td><td class="num up">+2.47</td><td class="num">29.86%</td><td class="num">1</td></tr>
+<tr><td class="num">14</td><td>2313</td><td>華通</td><td>電子零組件業</td><td>上市</td><td class="num">202.50</td><td class="num up">+9.76%</td><td class="num up">+2,885</td><td class="num up">+5.84</td><td class="num">10.41%</td><td class="num">2</td></tr>
+<tr><td class="num">15</td><td>8299</td><td>群聯</td><td>半導體業</td><td>上櫃</td><td class="num">1,735.00</td><td class="num up">+9.81%</td><td class="num up">+2,236</td><td class="num up">+38.79</td><td class="num">39.39%</td><td class="num">4</td></tr>
+<tr><td class="num">16</td><td>6278</td><td>台表科</td><td>光電業</td><td>上市</td><td class="num">184.00</td><td class="num up">+9.85%</td><td class="num up">+2,145</td><td class="num up">+3.95</td><td class="num">32.96%</td><td class="num">1</td></tr>
+<tr><td class="num">17</td><td>3105</td><td>穩懋</td><td>半導體業</td><td>上櫃</td><td class="num">488.50</td><td class="num up">+9.90%</td><td class="num up">+1,884</td><td class="num up">+9.20</td><td class="num">7.09%</td><td class="num">2</td></tr>
+<tr><td class="num">18</td><td>1303</td><td>南亞</td><td>塑膠工業</td><td>上市</td><td class="num">259.00</td><td class="num up">+7.47%</td><td class="num up">+1,705</td><td class="num up">+4.42</td><td class="num">1.74%</td><td class="num">4</td></tr>
+<tr><td class="num">19</td><td>3045</td><td>台灣大</td><td>通信網路業</td><td>上市</td><td class="num">124.50</td><td class="num up">+0.81%</td><td class="num up">+1,666</td><td class="num up">+2.07</td><td class="num">7.37%</td><td class="num">7</td></tr>
+<tr><td class="num">20</td><td>2345</td><td>智邦</td><td>通信網路業</td><td>上市</td><td class="num">1,620.00</td><td class="num up">+4.18%</td><td class="num up">+1,363</td><td class="num up">+22.08</td><td class="num">14.57%</td><td class="num">4</td></tr>
+</tbody></table></div></section>
+<section id="trust_sell">
+<h2>投信賣超排行（前 20 名）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th>產業</th>
+<th>市場</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th class="num">買賣超(張)</th>
+<th class="num">金額(億)</th>
+<th class="num">佔成交量</th>
+<th class="num">連賣天數</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2891</td><td>中信金</td><td>金融保險</td><td>上市</td><td class="num">68.80</td><td class="num down">-0.15%</td><td class="num down">-25,158</td><td class="num down">-17.31</td><td class="num">24.18%</td><td class="num">7</td></tr>
+<tr><td class="num">2</td><td>2882</td><td>國泰金</td><td>金融保險</td><td>上市</td><td class="num">104.50</td><td class="num up">+2.45%</td><td class="num down">-24,672</td><td class="num down">-25.78</td><td class="num">29.29%</td><td class="num">7</td></tr>
+<tr><td class="num">3</td><td>2887</td><td>台新新光金</td><td>金融保險</td><td>上市</td><td class="num">34.80</td><td class="num up">+0.29%</td><td class="num down">-21,316</td><td class="num down">-7.42</td><td class="num">16.09%</td><td class="num">5</td></tr>
+<tr><td class="num">4</td><td>2603</td><td>長榮</td><td>航運業</td><td>上市</td><td class="num">254.50</td><td class="num up">+2.21%</td><td class="num down">-20,320</td><td class="num down">-51.71</td><td class="num">51.44%</td><td class="num">4</td></tr>
+<tr><td class="num">5</td><td>2880</td><td>華南金</td><td>金融保險</td><td>上市</td><td class="num">45.30</td><td class="num up">+7.47%</td><td class="num down">-13,386</td><td class="num down">-6.06</td><td class="num">32.44%</td><td class="num">6</td></tr>
+<tr><td class="num">6</td><td>5871</td><td>中租-KY</td><td>其他</td><td>上市</td><td class="num">98.50</td><td class="num down">-1.20%</td><td class="num down">-13,318</td><td class="num down">-13.12</td><td class="num">6.79%</td><td class="num">8</td></tr>
+<tr><td class="num">7</td><td>2881</td><td>富邦金</td><td>金融保險</td><td>上市</td><td class="num">141.00</td><td class="num up">+0.71%</td><td class="num down">-8,197</td><td class="num down">-11.56</td><td class="num">17.76%</td><td class="num">3</td></tr>
+<tr><td class="num">8</td><td>2356</td><td>英業達</td><td>電腦及週邊設備業</td><td>上市</td><td class="num">42.40</td><td class="num up">+1.19%</td><td class="num down">-6,874</td><td class="num down">-2.91</td><td class="num">23.98%</td><td class="num">1</td></tr>
+<tr><td class="num">9</td><td>5876</td><td>上海商銀</td><td>金融保險</td><td>上市</td><td class="num">53.10</td><td class="num up">+6.63%</td><td class="num down">-6,554</td><td class="num down">-3.48</td><td class="num">23.58%</td><td class="num">6</td></tr>
+<tr><td class="num">10</td><td>5347</td><td>世界</td><td>半導體業</td><td>上櫃</td><td class="num">128.50</td><td class="num up">+5.76%</td><td class="num down">-3,454</td><td class="num down">-4.44</td><td class="num">14.51%</td><td class="num">6</td></tr>
+<tr><td class="num">11</td><td>2885</td><td>元大金</td><td>金融保險</td><td>上市</td><td class="num">64.20</td><td class="num up">+1.58%</td><td class="num down">-3,071</td><td class="num down">-1.97</td><td class="num">3.93%</td><td class="num">1</td></tr>
+<tr><td class="num">12</td><td>3264</td><td>欣銓</td><td>半導體業</td><td>上櫃</td><td class="num">164.00</td><td class="num up">+7.19%</td><td class="num down">-3,044</td><td class="num down">-4.99</td><td class="num">30.72%</td><td class="num">3</td></tr>
+<tr><td class="num">13</td><td>1802</td><td>台玻</td><td>玻璃陶瓷</td><td>上市</td><td class="num">62.00</td><td class="num up">+9.93%</td><td class="num down">-2,707</td><td class="num down">-1.68</td><td class="num">1.26%</td><td class="num">1</td></tr>
+<tr><td class="num">14</td><td>8046</td><td>南電</td><td>電子零組件業</td><td>上市</td><td class="num">747.00</td><td class="num up">+4.77%</td><td class="num down">-2,398</td><td class="num down">-17.91</td><td class="num">5.58%</td><td class="num">10</td></tr>
+<tr><td class="num">15</td><td>8150</td><td>南茂</td><td>半導體業</td><td>上市</td><td class="num">73.60</td><td class="num up">+7.29%</td><td class="num down">-2,030</td><td class="num down">-1.49</td><td class="num">13.56%</td><td class="num">1</td></tr>
+<tr><td class="num">16</td><td>2344</td><td>華邦電</td><td>半導體業</td><td>上市</td><td class="num">114.00</td><td class="num up">+9.62%</td><td class="num down">-1,903</td><td class="num down">-2.17</td><td class="num">1.83%</td><td class="num">1</td></tr>
+<tr><td class="num">17</td><td>1301</td><td>台塑</td><td>塑膠工業</td><td>上市</td><td class="num">62.50</td><td class="num up">+3.99%</td><td class="num down">-1,850</td><td class="num down">-1.16</td><td class="num">7.39%</td><td class="num">1</td></tr>
+<tr><td class="num">18</td><td>3036</td><td>文曄</td><td>電子通路業</td><td>上市</td><td class="num">174.50</td><td class="num up">+0.87%</td><td class="num down">-1,842</td><td class="num down">-3.21</td><td class="num">26.36%</td><td class="num">1</td></tr>
+<tr><td class="num">19</td><td>6147</td><td>頎邦</td><td>半導體業</td><td>上櫃</td><td class="num">139.50</td><td class="num up">+7.72%</td><td class="num down">-1,742</td><td class="num down">-2.43</td><td class="num">9.67%</td><td class="num">1</td></tr>
+<tr><td class="num">20</td><td>2408</td><td>南亞科</td><td>半導體業</td><td>上市</td><td class="num">338.50</td><td class="num up">+9.90%</td><td class="num down">-1,466</td><td class="num down">-4.96</td><td class="num">3.58%</td><td class="num">1</td></tr>
+</tbody></table></div></section>
+<section id="sync_buy">
+<h2>外資投信同步買超（前 20 名）</h2>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th>產業</th>
+<th>市場</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th class="num">外資(張)</th>
+<th class="num">投信(張)</th>
+<th class="num">合計金額(億)</th>
+<th class="num">合計佔成交量</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2618</td><td>長榮航</td><td>航運業</td><td>上市</td><td class="num">49.95</td><td class="num up">+9.90%</td><td class="num up">+25,604</td><td class="num up">+11,870</td><td class="num up">+18.72</td><td class="num">33.58%</td></tr>
+<tr><td class="num">2</td><td>2303</td><td>聯電</td><td>半導體業</td><td>上市</td><td class="num">91.60</td><td class="num up">+4.69%</td><td class="num up">+12,242</td><td class="num up">+19,267</td><td class="num up">+28.86</td><td class="num">19.30%</td></tr>
+<tr><td class="num">3</td><td>3481</td><td>群創</td><td>光電業</td><td>上市</td><td class="num">35.45</td><td class="num up">+8.91%</td><td class="num up">+22,983</td><td class="num up">+1,227</td><td class="num up">+8.58</td><td class="num">19.81%</td></tr>
+<tr><td class="num">4</td><td>2002</td><td>中鋼</td><td>鋼鐵工業</td><td>上市</td><td class="num">18.45</td><td class="num up">+6.96%</td><td class="num up">+22,133</td><td class="num up">+100</td><td class="num up">+4.10</td><td class="num">33.50%</td></tr>
+<tr><td class="num">5</td><td>2610</td><td>華航</td><td>航運業</td><td>上市</td><td class="num">22.85</td><td class="num up">+5.79%</td><td class="num up">+9,536</td><td class="num up">+6,411</td><td class="num up">+3.64</td><td class="num">29.53%</td></tr>
+<tr><td class="num">6</td><td>9933</td><td>中鼎</td><td>其他</td><td>上市</td><td class="num">58.30</td><td class="num up">+7.76%</td><td class="num up">+5,178</td><td class="num up">+1</td><td class="num up">+3.02</td><td class="num">28.67%</td></tr>
+<tr><td class="num">7</td><td>1101</td><td>台泥</td><td>水泥工業</td><td>上市</td><td class="num">25.55</td><td class="num up">+2.00%</td><td class="num up">+58</td><td class="num up">+5,029</td><td class="num up">+1.30</td><td class="num">26.35%</td></tr>
+<tr><td class="num">8</td><td>3045</td><td>台灣大</td><td>通信網路業</td><td>上市</td><td class="num">124.50</td><td class="num up">+0.81%</td><td class="num up">+3,256</td><td class="num up">+1,666</td><td class="num up">+6.13</td><td class="num">21.78%</td></tr>
+<tr><td class="num">9</td><td>2330</td><td>台積電</td><td>半導體業</td><td>上市</td><td class="num">2,280.00</td><td class="num up">+4.59%</td><td class="num up">+3,664</td><td class="num up">+1,242</td><td class="num up">+111.84</td><td class="num">8.16%</td></tr>
+<tr><td class="num">10</td><td>3105</td><td>穩懋</td><td>半導體業</td><td>上櫃</td><td class="num">488.50</td><td class="num up">+9.90%</td><td class="num up">+1,941</td><td class="num up">+1,884</td><td class="num up">+18.69</td><td class="num">14.39%</td></tr>
+<tr><td class="num">11</td><td>1605</td><td>華新</td><td>電器電纜</td><td>上市</td><td class="num">30.30</td><td class="num up">+4.66%</td><td class="num up">+3,725</td><td class="num up">+3</td><td class="num up">+1.13</td><td class="num">25.56%</td></tr>
+<tr><td class="num">12</td><td>1326</td><td>台化</td><td>塑膠工業</td><td>上市</td><td class="num">65.60</td><td class="num up">+5.30%</td><td class="num up">+3,647</td><td class="num up">+65</td><td class="num up">+2.44</td><td class="num">22.18%</td></tr>
+<tr><td class="num">13</td><td>1303</td><td>南亞</td><td>塑膠工業</td><td>上市</td><td class="num">259.00</td><td class="num up">+7.47%</td><td class="num up">+1,831</td><td class="num up">+1,705</td><td class="num up">+9.16</td><td class="num">3.60%</td></tr>
+<tr><td class="num">14</td><td>2027</td><td>大成鋼</td><td>鋼鐵工業</td><td>上市</td><td class="num">45.00</td><td class="num up">+2.39%</td><td class="num up">+2,615</td><td class="num up">+286</td><td class="num up">+1.31</td><td class="num">29.07%</td></tr>
+<tr><td class="num">15</td><td>4958</td><td>臻鼎-KY</td><td>電子零組件業</td><td>上市</td><td class="num">381.00</td><td class="num up">+9.96%</td><td class="num up">+2,167</td><td class="num up">+625</td><td class="num up">+10.64</td><td class="num">16.40%</td></tr>
+<tr><td class="num">16</td><td>2492</td><td>華新科</td><td>電子零組件業</td><td>上市</td><td class="num">229.00</td><td class="num up">+9.83%</td><td class="num up">+2,353</td><td class="num up">+325</td><td class="num up">+6.13</td><td class="num">20.28%</td></tr>
+<tr><td class="num">17</td><td>6505</td><td>台塑化</td><td>油電燃氣業</td><td>上市</td><td class="num">90.10</td><td class="num up">+4.40%</td><td class="num up">+2,191</td><td class="num up">+335</td><td class="num up">+2.28</td><td class="num">22.87%</td></tr>
+<tr><td class="num">18</td><td>2454</td><td>聯發科</td><td>半導體業</td><td>上市</td><td class="num">3,995.00</td><td class="num up">+8.56%</td><td class="num up">+1,417</td><td class="num up">+654</td><td class="num up">+82.72</td><td class="num">14.89%</td></tr>
+<tr><td class="num">19</td><td>3714</td><td>富采</td><td>光電業</td><td>上市</td><td class="num">77.50</td><td class="num up">+9.93%</td><td class="num up">+1,994</td><td class="num up">+1</td><td class="num up">+1.55</td><td class="num">51.49%</td></tr>
+<tr><td class="num">20</td><td>2337</td><td>旺宏</td><td>半導體業</td><td>上市</td><td class="num">70.10</td><td class="num up">+7.19%</td><td class="num up">+1,911</td><td class="num up">+2</td><td class="num up">+1.34</td><td class="num">4.46%</td></tr>
+</tbody></table></div></section>
+<section id="foreign_streak">
+<h2>外資連續買超（連買 3 天以上，前 20 名）</h2>
+<p class="note">最多回溯 10 個交易日，天數為 10 表示至少連買 10 天；累計金額以今日收盤價估算</p>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th class="num">連買天數</th>
+<th class="num">累計買超(張)</th>
+<th class="num">累計金額(億)</th>
+<th class="num">今日買超(張)</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th>產業</th>
+<th>市場</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2597</td><td>潤弘</td><td class="num">10</td><td class="num up">+3,872</td><td class="num up">+7.43</td><td class="num up">+123</td><td class="num">192.00</td><td class="num">+0.00%</td><td>建材營造</td><td>上市</td></tr>
+<tr><td class="num">2</td><td>5328</td><td>華容</td><td class="num">10</td><td class="num up">+3,019</td><td class="num up">+1.09</td><td class="num up">+106</td><td class="num">36.10</td><td class="num up">+8.73%</td><td>電子零組件業</td><td>上櫃</td></tr>
+<tr><td class="num">3</td><td>3013</td><td>晟銘電</td><td class="num">10</td><td class="num up">+2,023</td><td class="num up">+1.29</td><td class="num up">+223</td><td class="num">63.70</td><td class="num up">+6.70%</td><td>電腦及週邊設備業</td><td>上市</td></tr>
+<tr><td class="num">4</td><td>3630</td><td>新鉅科</td><td class="num">10</td><td class="num up">+1,117</td><td class="num up">+0.22</td><td class="num up">+116</td><td class="num">20.00</td><td class="num up">+5.26%</td><td>光電業</td><td>上櫃</td></tr>
+<tr><td class="num">5</td><td>5234</td><td>達興材料</td><td class="num">10</td><td class="num up">+779</td><td class="num up">+1.83</td><td class="num up">+256</td><td class="num">234.50</td><td class="num up">+7.08%</td><td>光電業</td><td>上市</td></tr>
+<tr><td class="num">6</td><td>8404</td><td>百和興業-KY</td><td class="num">10</td><td class="num up">+704</td><td class="num up">+0.08</td><td class="num up">+117</td><td class="num">10.95</td><td class="num up">+8.96%</td><td>其他</td><td>上市</td></tr>
+<tr><td class="num">7</td><td>8924</td><td>大田</td><td class="num">10</td><td class="num up">+184</td><td class="num up">+0.07</td><td class="num up">+4</td><td class="num">35.50</td><td class="num up">+0.14%</td><td>其他</td><td>上櫃</td></tr>
+<tr><td class="num">8</td><td>8059</td><td>凱碩</td><td class="num">10</td><td class="num up">+163</td><td class="num up">+0.01</td><td class="num up">+16</td><td class="num">9.14</td><td class="num up">+1.56%</td><td>通信網路業</td><td>上櫃</td></tr>
+<tr><td class="num">9</td><td>2247</td><td>汎德永業</td><td class="num">10</td><td class="num up">+107</td><td class="num up">+0.22</td><td class="num up">+5</td><td class="num">206.00</td><td class="num up">+0.49%</td><td>汽車工業</td><td>上市</td></tr>
+<tr><td class="num">10</td><td>5903</td><td>全家</td><td class="num">10</td><td class="num up">+105</td><td class="num up">+0.20</td><td class="num up">+5</td><td class="num">190.00</td><td class="num up">+0.26%</td><td>貿易百貨</td><td>上櫃</td></tr>
+<tr><td class="num">11</td><td>3623</td><td>富晶通</td><td class="num">10</td><td class="num up">+73</td><td class="num up">+0.01</td><td class="num up">+7</td><td class="num">19.45</td><td class="num up">+2.91%</td><td>光電業</td><td>上櫃</td></tr>
+<tr><td class="num">12</td><td>7839</td><td>達人網</td><td class="num">10</td><td class="num up">+58</td><td class="num up">+0.02</td><td class="num up">+3</td><td class="num">39.85</td><td class="num down">-2.21%</td><td>數位雲端類</td><td>上櫃</td></tr>
+<tr><td class="num">13</td><td>6124</td><td>業強</td><td class="num">10</td><td class="num up">+52</td><td class="num up">+0.01</td><td class="num up">+2</td><td class="num">23.55</td><td class="num down">-0.42%</td><td>電子零組件業</td><td>上櫃</td></tr>
+<tr><td class="num">14</td><td>2432</td><td>倚天</td><td class="num">10</td><td class="num up">+45</td><td class="num up">+0.01</td><td class="num up">+2</td><td class="num">27.40</td><td class="num up">+1.86%</td><td>通信網路業</td><td>上市</td></tr>
+<tr><td class="num">15</td><td>5871</td><td>中租-KY</td><td class="num">9</td><td class="num up">+57,553</td><td class="num up">+56.69</td><td class="num up">+5,038</td><td class="num">98.50</td><td class="num down">-1.20%</td><td>其他</td><td>上市</td></tr>
+<tr><td class="num">16</td><td>2399</td><td>映泰</td><td class="num">9</td><td class="num up">+2,533</td><td class="num up">+0.83</td><td class="num up">+619</td><td class="num">32.60</td><td class="num up">+5.84%</td><td>電腦及週邊設備業</td><td>上市</td></tr>
+<tr><td class="num">17</td><td>6163</td><td>華電網</td><td class="num">9</td><td class="num up">+1,826</td><td class="num up">+0.69</td><td class="num up">+338</td><td class="num">37.90</td><td class="num up">+8.44%</td><td>通信網路業</td><td>上櫃</td></tr>
+<tr><td class="num">18</td><td>4113</td><td>聯上</td><td class="num">9</td><td class="num up">+247</td><td class="num up">+0.03</td><td class="num up">+1</td><td class="num">12.35</td><td class="num up">+1.23%</td><td>建材營造</td><td>上櫃</td></tr>
+<tr><td class="num">19</td><td>8499</td><td>鼎炫-KY</td><td class="num">9</td><td class="num up">+152</td><td class="num up">+0.25</td><td class="num up">+15</td><td class="num">162.00</td><td class="num up">+1.89%</td><td>其他</td><td>上市</td></tr>
+<tr><td class="num">20</td><td>3555</td><td>博士旺</td><td class="num">9</td><td class="num up">+114</td><td class="num up">+0.15</td><td class="num up">+20</td><td class="num">130.00</td><td class="num up">+9.70%</td><td>半導體業</td><td>上櫃</td></tr>
+</tbody></table></div></section>
+<section id="trust_streak">
+<h2>投信連續買超（連買 3 天以上，前 20 名）</h2>
+<p class="note">最多回溯 10 個交易日，天數為 10 表示至少連買 10 天；累計金額以今日收盤價估算</p>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th class="num">連買天數</th>
+<th class="num">累計買超(張)</th>
+<th class="num">累計金額(億)</th>
+<th class="num">今日買超(張)</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th>產業</th>
+<th>市場</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>3665</td><td>貿聯-KY</td><td class="num">10</td><td class="num up">+10,020</td><td class="num up">+182.87</td><td class="num up">+672</td><td class="num">1,825.00</td><td class="num up">+8.63%</td><td>其他電子業</td><td>上市</td></tr>
+<tr><td class="num">2</td><td>8016</td><td>矽創</td><td class="num">10</td><td class="num up">+2,713</td><td class="num up">+6.69</td><td class="num up">+106</td><td class="num">246.50</td><td class="num up">+2.49%</td><td>半導體業</td><td>上市</td></tr>
+<tr><td class="num">3</td><td>6223</td><td>旺矽</td><td class="num">10</td><td class="num up">+1,161</td><td class="num up">+50.14</td><td class="num up">+24</td><td class="num">4,320.00</td><td class="num up">+9.92%</td><td>半導體業</td><td>上櫃</td></tr>
+<tr><td class="num">4</td><td>2412</td><td>中華電</td><td class="num">9</td><td class="num up">+113,736</td><td class="num up">+187.67</td><td class="num up">+21,112</td><td class="num">165.00</td><td class="num down">-0.30%</td><td>通信網路業</td><td>上市</td></tr>
+<tr><td class="num">5</td><td>5269</td><td>祥碩</td><td class="num">8</td><td class="num up">+258</td><td class="num up">+2.97</td><td class="num up">+16</td><td class="num">1,150.00</td><td class="num up">+2.68%</td><td>半導體業</td><td>上市</td></tr>
+<tr><td class="num">6</td><td>2886</td><td>兆豐金</td><td class="num">7</td><td class="num up">+167,353</td><td class="num up">+80.16</td><td class="num up">+38,239</td><td class="num">47.90</td><td class="num up">+1.81%</td><td>金融保險</td><td>上市</td></tr>
+<tr><td class="num">7</td><td>3045</td><td>台灣大</td><td class="num">7</td><td class="num up">+17,673</td><td class="num up">+22.00</td><td class="num up">+1,666</td><td class="num">124.50</td><td class="num up">+0.81%</td><td>通信網路業</td><td>上市</td></tr>
+<tr><td class="num">8</td><td>6669</td><td>緯穎</td><td class="num">7</td><td class="num up">+2,757</td><td class="num up">+47.84</td><td class="num up">+444</td><td class="num">1,735.00</td><td class="num up">+3.89%</td><td>電腦及週邊設備業</td><td>上市</td></tr>
+<tr><td class="num">9</td><td>2006</td><td>東和鋼鐵</td><td class="num">7</td><td class="num up">+351</td><td class="num up">+0.29</td><td class="num up">+85</td><td class="num">81.80</td><td class="num down">-0.24%</td><td>鋼鐵工業</td><td>上市</td></tr>
+<tr><td class="num">10</td><td>2890</td><td>永豐金</td><td class="num">6</td><td class="num up">+164,419</td><td class="num up">+57.88</td><td class="num up">+38,899</td><td class="num">35.20</td><td class="num up">+0.43%</td><td>金融保險</td><td>上市</td></tr>
+<tr><td class="num">11</td><td>2892</td><td>第一金</td><td class="num">6</td><td class="num up">+154,328</td><td class="num up">+55.17</td><td class="num up">+36,881</td><td class="num">35.75</td><td class="num up">+0.14%</td><td>金融保險</td><td>上市</td></tr>
+<tr><td class="num">12</td><td>1216</td><td>統一</td><td class="num">6</td><td class="num up">+39,425</td><td class="num up">+30.59</td><td class="num up">+7,031</td><td class="num">77.60</td><td class="num down">-0.39%</td><td>食品工業</td><td>上市</td></tr>
+<tr><td class="num">13</td><td>2301</td><td>光寶科</td><td class="num">6</td><td class="num up">+21,026</td><td class="num up">+44.26</td><td class="num up">+7,648</td><td class="num">210.50</td><td class="num up">+7.67%</td><td>電腦及週邊設備業</td><td>上市</td></tr>
+<tr><td class="num">14</td><td>2330</td><td>台積電</td><td class="num">6</td><td class="num up">+10,334</td><td class="num up">+235.60</td><td class="num up">+1,242</td><td class="num">2,280.00</td><td class="num up">+4.59%</td><td>半導體業</td><td>上市</td></tr>
+<tr><td class="num">15</td><td>5009</td><td>榮剛</td><td class="num">5</td><td class="num up">+495</td><td class="num up">+0.14</td><td class="num up">+20</td><td class="num">28.60</td><td class="num down">-0.17%</td><td>鋼鐵工業</td><td>上櫃</td></tr>
+<tr><td class="num">16</td><td>4967</td><td>十銓</td><td class="num">5</td><td class="num up">+237</td><td class="num up">+0.57</td><td class="num up">+70</td><td class="num">239.00</td><td class="num up">+1.70%</td><td>半導體業</td><td>上市</td></tr>
+<tr><td class="num">17</td><td>2303</td><td>聯電</td><td class="num">4</td><td class="num up">+68,634</td><td class="num up">+62.87</td><td class="num up">+19,267</td><td class="num">91.60</td><td class="num up">+4.69%</td><td>半導體業</td><td>上市</td></tr>
+<tr><td class="num">18</td><td>3711</td><td>日月光投控</td><td class="num">4</td><td class="num up">+15,948</td><td class="num up">+89.79</td><td class="num up">+4,547</td><td class="num">563.00</td><td class="num up">+9.53%</td><td>半導體業</td><td>上市</td></tr>
+<tr><td class="num">19</td><td>1303</td><td>南亞</td><td class="num">4</td><td class="num up">+13,979</td><td class="num up">+36.21</td><td class="num up">+1,705</td><td class="num">259.00</td><td class="num up">+7.47%</td><td>塑膠工業</td><td>上市</td></tr>
+<tr><td class="num">20</td><td>8299</td><td>群聯</td><td class="num">4</td><td class="num up">+8,948</td><td class="num up">+155.25</td><td class="num up">+2,236</td><td class="num">1,735.00</td><td class="num up">+9.81%</td><td>半導體業</td><td>上櫃</td></tr>
+</tbody></table></div></section>
+<section id="industry">
+<h2>產業別法人淨買賣（外資＋投信）</h2>
+<p class="note">金額以個股收盤價估算</p>
+<div class="table-wrap"><table><thead><tr>
+<th>產業</th>
+<th class="num">外資(億)</th>
+<th class="num">投信(億)</th>
+<th class="num">合計(億)</th>
+</tr></thead><tbody>
+<tr><td>半導體業</td><td class="num up">+273.04</td><td class="num up">+112.14</td><td class="num up">+385.19</td></tr>
+<tr><td>通信網路業</td><td class="num down">-48.46</td><td class="num up">+79.94</td><td class="num up">+31.49</td></tr>
+<tr><td>光電業</td><td class="num up">+29.90</td><td class="num down">-2.28</td><td class="num up">+27.63</td></tr>
+<tr><td>塑膠工業</td><td class="num up">+10.91</td><td class="num up">+3.30</td><td class="num up">+14.21</td></tr>
+<tr><td>其他電子業</td><td class="num up">+1.49</td><td class="num up">+10.79</td><td class="num up">+12.28</td></tr>
+<tr><td>其他電子類</td><td class="num up">+12.76</td><td class="num down">-1.65</td><td class="num up">+11.12</td></tr>
+<tr><td>航運業</td><td class="num up">+54.06</td><td class="num down">-44.65</td><td class="num up">+9.41</td></tr>
+<tr><td>資訊服務業</td><td class="num up">+7.59</td><td class="num down">-0.28</td><td class="num up">+7.32</td></tr>
+<tr><td>文化創意業</td><td class="num up">+6.78</td><td class="num up">+0.45</td><td class="num up">+7.23</td></tr>
+<tr><td>玻璃陶瓷</td><td class="num up">+7.43</td><td class="num down">-1.68</td><td class="num up">+5.75</td></tr>
+<tr><td>鋼鐵工業</td><td class="num up">+4.44</td><td class="num up">+0.20</td><td class="num up">+4.64</td></tr>
+<tr><td>生技醫療業</td><td class="num up">+3.65</td><td class="num up">+0.04</td><td class="num up">+3.70</td></tr>
+<tr><td>電腦及週邊設備業</td><td class="num down">-20.26</td><td class="num up">+22.70</td><td class="num up">+2.45</td></tr>
+<tr><td>電機機械</td><td class="num down">-0.89</td><td class="num up">+3.32</td><td class="num up">+2.43</td></tr>
+<tr><td>紡織纖維</td><td class="num up">+2.45</td><td class="num down">-0.20</td><td class="num up">+2.25</td></tr>
+<tr><td>油電燃氣業</td><td class="num up">+1.86</td><td class="num up">+0.30</td><td class="num up">+2.16</td></tr>
+<tr><td>汽車工業</td><td class="num up">+1.46</td><td class="num down">-0.01</td><td class="num up">+1.45</td></tr>
+<tr><td>建材營造</td><td class="num up">+1.33</td><td class="num down">-0.07</td><td class="num up">+1.26</td></tr>
+<tr><td>電器電纜</td><td class="num up">+1.18</td><td class="num up">+0.00</td><td class="num up">+1.18</td></tr>
+<tr><td>創新版股票</td><td class="num up">+1.17</td><td class="num down">-0.05</td><td class="num up">+1.12</td></tr>
+<tr><td>化學生技醫療</td><td class="num up">+0.97</td><td class="num">+0.00</td><td class="num up">+0.97</td></tr>
+<tr><td>金融業</td><td class="num up">+0.55</td><td class="num down">-0.00</td><td class="num up">+0.55</td></tr>
+<tr><td>綠能環保</td><td class="num up">+0.60</td><td class="num down">-0.10</td><td class="num up">+0.49</td></tr>
+<tr><td>電子通路業</td><td class="num up">+1.74</td><td class="num down">-1.26</td><td class="num up">+0.48</td></tr>
+<tr><td>數位雲端</td><td class="num up">+0.37</td><td class="num">+0.00</td><td class="num up">+0.37</td></tr>
+<tr><td>電子通路類</td><td class="num up">+0.30</td><td class="num">+0.00</td><td class="num up">+0.30</td></tr>
+<tr><td>化學工業</td><td class="num up">+0.22</td><td class="num up">+0.05</td><td class="num up">+0.27</td></tr>
+<tr><td>數位雲端類</td><td class="num up">+0.24</td><td class="num">+0.00</td><td class="num up">+0.24</td></tr>
+<tr><td>存託憑證</td><td class="num up">+0.16</td><td class="num">+0.00</td><td class="num up">+0.16</td></tr>
+<tr><td>綠能環保類</td><td class="num up">+0.03</td><td class="num">+0.00</td><td class="num up">+0.03</td></tr>
+<tr><td>農業科技業</td><td class="num up">+0.00</td><td class="num">+0.00</td><td class="num up">+0.00</td></tr>
+<tr><td>居家生活</td><td class="num up">+0.00</td><td class="num">+0.00</td><td class="num up">+0.00</td></tr>
+<tr><td>居家生活類</td><td class="num up">+0.00</td><td class="num">+0.00</td><td class="num up">+0.00</td></tr>
+<tr><td>觀光餐旅</td><td class="num down">-0.00</td><td class="num">+0.00</td><td class="num down">-0.00</td></tr>
+<tr><td>運動休閒</td><td class="num down">-0.04</td><td class="num">+0.00</td><td class="num down">-0.04</td></tr>
+<tr><td>電子商務業</td><td class="num down">-0.13</td><td class="num down">-0.00</td><td class="num down">-0.13</td></tr>
+<tr><td>創新板股票</td><td class="num down">-0.20</td><td class="num">+0.00</td><td class="num down">-0.20</td></tr>
+<tr><td>造紙工業</td><td class="num down">-0.41</td><td class="num up">+0.00</td><td class="num down">-0.40</td></tr>
+<tr><td>觀光事業</td><td class="num down">-0.48</td><td class="num down">-0.00</td><td class="num down">-0.49</td></tr>
+<tr><td>水泥工業</td><td class="num down">-1.85</td><td class="num up">+1.28</td><td class="num down">-0.57</td></tr>
+<tr><td>橡膠工業</td><td class="num down">-0.57</td><td class="num down">-0.01</td><td class="num down">-0.58</td></tr>
+<tr><td>食品工業</td><td class="num down">-6.45</td><td class="num up">+5.46</td><td class="num down">-0.99</td></tr>
+<tr><td>貿易百貨</td><td class="num up">+1.39</td><td class="num down">-2.47</td><td class="num down">-1.08</td></tr>
+<tr><td>其他</td><td class="num up">+8.25</td><td class="num down">-13.16</td><td class="num down">-4.91</td></tr>
+<tr><td>金融保險</td><td class="num up">+8.40</td><td class="num down">-29.10</td><td class="num down">-20.70</td></tr>
+<tr><td>電子零組件業</td><td class="num down">-34.98</td><td class="num up">+5.78</td><td class="num down">-29.20</td></tr>
+</tbody></table></div></section>
+<section id="etf">
+<h2>高股息 ETF 法人買賣超</h2>
+<p class="note">依三大法人合計買賣超排序；ETF 的自營商買賣多為造市避險，參考價值較低；外資連續天數正數為連買、負數為連賣</p>
+<div class="table-wrap"><table><thead><tr>
+<th>代號</th>
+<th>名稱</th>
+<th class="num">三大法人(張)</th>
+<th class="num">外資(張)</th>
+<th class="num">投信(張)</th>
+<th class="num">自營商(張)</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+<th class="num">成交量(張)</th>
+<th class="num">外資連續天數</th>
+</tr></thead><tbody>
+<tr><td>00940</td><td>元大台灣價值高息</td><td class="num up">+2,383</td><td class="num up">+1,838</td><td class="num">+0</td><td class="num up">+545</td><td class="num">11.54</td><td class="num up">+2.40%</td><td class="num">9,627</td><td class="num up">+2</td></tr>
+<tr><td>00915</td><td>凱基優選高股息30</td><td class="num up">+191</td><td class="num up">+100</td><td class="num">+0</td><td class="num up">+91</td><td class="num">29.57</td><td class="num up">+1.93%</td><td class="num">798</td><td class="num up">+1</td></tr>
+<tr><td>00934</td><td>中信成長高股息</td><td class="num down">-70</td><td class="num up">+687</td><td class="num">+0</td><td class="num down">-757</td><td class="num">25.96</td><td class="num up">+2.20%</td><td class="num">2,758</td><td class="num up">+4</td></tr>
+<tr><td>00929</td><td>復華台灣科技優息</td><td class="num down">-668</td><td class="num up">+1,844</td><td class="num">+0</td><td class="num down">-2,511</td><td class="num">23.45</td><td class="num up">+2.45%</td><td class="num">24,013</td><td class="num up">+1</td></tr>
+<tr><td>00713</td><td>元大台灣高息低波</td><td class="num down">-706</td><td class="num up">+616</td><td class="num">+0</td><td class="num down">-1,322</td><td class="num">60.00</td><td class="num up">+0.42%</td><td class="num">3,852</td><td class="num up">+1</td></tr>
+<tr><td>00939</td><td>統一台灣高息動能</td><td class="num down">-1,100</td><td class="num down">-28</td><td class="num">+0</td><td class="num down">-1,072</td><td class="num">22.18</td><td class="num up">+2.31%</td><td class="num">3,310</td><td class="num down">-6</td></tr>
+<tr><td>00918</td><td>大華優利高填息30</td><td class="num down">-5,829</td><td class="num down">-1,622</td><td class="num">+0</td><td class="num down">-4,207</td><td class="num">30.62</td><td class="num up">+1.46%</td><td class="num">17,332</td><td class="num down">-2</td></tr>
+<tr><td>0056</td><td>元大高股息</td><td class="num down">-9,406</td><td class="num down">-2,012</td><td class="num up">+2,426</td><td class="num down">-9,820</td><td class="num">48.19</td><td class="num up">+2.60%</td><td class="num">44,704</td><td class="num down">-2</td></tr>
+<tr><td>00878</td><td>國泰永續高股息</td><td class="num down">-13,443</td><td class="num up">+1,208</td><td class="num">+0</td><td class="num down">-14,651</td><td class="num">29.84</td><td class="num up">+1.98%</td><td class="num">42,144</td><td class="num up">+1</td></tr>
+<tr><td>00919</td><td>群益台灣精選高息</td><td class="num down">-35,162</td><td class="num down">-4,078</td><td class="num">+0</td><td class="num down">-31,084</td><td class="num">28.92</td><td class="num up">+0.70%</td><td class="num">69,282</td><td class="num down">-1</td></tr>
+</tbody></table></div></section>
+<section id="margin_up">
+<h2>融資增加排行（前 20 名）</h2>
+<p class="note">上市櫃普通股合計：融資 +0 張、融券 +0 張</p>
+<p>（無資料）</p></section>
+<section id="margin_down">
+<h2>融資減少排行（前 20 名）</h2>
+<p class="note">上市櫃普通股合計：融資 +0 張、融券 +0 張</p>
+<p>（無資料）</p></section>
+<section id="short_up">
+<h2>融券增加排行（前 20 名）</h2>
+<p class="note">上市櫃普通股合計：融資 +0 張、融券 +0 張</p>
+<p>（無資料）</p></section>
+<section id="holder_up">
+<h2>千張大戶持股增加（前 20 名）</h2>
+<p class="note">集保資料日期 2026-11-27（與前一週 2026-11-20 比較），每週更新一次；千張大戶指持股超過 1,000 張的股東；股東人數減少通常代表籌碼集中</p>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th class="num">週增減(百分點)</th>
+<th class="num">千張大戶持股</th>
+<th class="num">股東人數</th>
+<th class="num">人數增減</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>6870</td><td>騰雲</td><td class="num up">+7.23</td><td class="num">54.71%</td><td class="num">2,429</td><td class="num down">-9</td><td class="num">505.00</td><td class="num up">+3.80%</td></tr>
+<tr><td class="num">2</td><td>7631</td><td>聚賢研發-創</td><td class="num up">+5.19</td><td class="num">51.39%</td><td class="num">1,230</td><td class="num down">-13</td><td class="num">97.90</td><td class="num up">+4.15%</td></tr>
+<tr><td class="num">3</td><td>5212</td><td>凌網</td><td class="num up">+2.92</td><td class="num">66.88%</td><td class="num">9,917</td><td class="num down">-3</td><td class="num">48.10</td><td class="num up">+1.91%</td></tr>
+<tr><td class="num">4</td><td>4768</td><td>晶呈科技</td><td class="num up">+2.87</td><td class="num">22.36%</td><td class="num">16,460</td><td class="num down">-126</td><td class="num">253.50</td><td class="num up">+6.51%</td></tr>
+<tr><td class="num">5</td><td>3011</td><td>今皓</td><td class="num up">+2.83</td><td class="num">30.04%</td><td class="num">49,091</td><td class="num up">+150</td><td class="num">8.46</td><td class="num down">-0.47%</td></tr>
+<tr><td class="num">6</td><td>1570</td><td>力肯</td><td class="num up">+2.79</td><td class="num">49.28%</td><td class="num">35,212</td><td class="num up">+59</td><td class="num">24.20</td><td class="num up">+0.83%</td></tr>
+<tr><td class="num">7</td><td>6752</td><td>叡揚</td><td class="num up">+2.68</td><td class="num">23.79%</td><td class="num">3,776</td><td class="num down">-13</td><td class="num">84.20</td><td class="num up">+3.19%</td></tr>
+<tr><td class="num">8</td><td>8021</td><td>尖點</td><td class="num up">+2.68</td><td class="num">36.93%</td><td class="num">92,670</td><td class="num down">-206</td><td class="num">283.00</td><td class="num up">+9.90%</td></tr>
+<tr><td class="num">9</td><td>6771</td><td>平和環保-創</td><td class="num up">+2.56</td><td class="num">23.94%</td><td class="num">1,733</td><td class="num down">-2</td><td class="num">33.65</td><td class="num down">-0.59%</td></tr>
+<tr><td class="num">10</td><td>3653</td><td>健策</td><td class="num up">+2.20</td><td class="num">61.25%</td><td class="num">41,498</td><td class="num down">-40</td><td class="num">5,210.00</td><td class="num up">+6.65%</td></tr>
+<tr><td class="num">11</td><td>6194</td><td>育富</td><td class="num up">+2.20</td><td class="num">39.29%</td><td class="num">4,701</td><td class="num down">-12</td><td class="num">29.80</td><td class="num up">+0.34%</td></tr>
+<tr><td class="num">12</td><td>3354</td><td>律勝</td><td class="num up">+2.13</td><td class="num">75.26%</td><td class="num">6,307</td><td class="num down">-27</td><td class="num">29.10</td><td class="num up">+4.68%</td></tr>
+<tr><td class="num">13</td><td>6130</td><td>上亞科技</td><td class="num up">+2.08</td><td class="num">50.93%</td><td class="num">29,835</td><td class="num up">+84</td><td class="num">22.75</td><td class="num up">+3.41%</td></tr>
+<tr><td class="num">14</td><td>6140</td><td>訊達</td><td class="num up">+2.08</td><td class="num">36.53%</td><td class="num">9,506</td><td class="num down">-8</td><td class="num">31.65</td><td class="num up">+4.98%</td></tr>
+<tr><td class="num">15</td><td>6531</td><td>愛普*</td><td class="num up">+2.07</td><td class="num">52.70%</td><td class="num">48,998</td><td class="num up">+275</td><td class="num">551.00</td><td class="num up">+6.17%</td></tr>
+<tr><td class="num">16</td><td>1569</td><td>濱川</td><td class="num up">+2.02</td><td class="num">49.81%</td><td class="num">25,396</td><td class="num down">-145</td><td class="num">81.70</td><td class="num up">+9.96%</td></tr>
+<tr><td class="num">17</td><td>1727</td><td>中華化</td><td class="num up">+1.93</td><td class="num">47.76%</td><td class="num">26,164</td><td class="num down">-194</td><td class="num">71.00</td><td class="num up">+5.19%</td></tr>
+<tr><td class="num">18</td><td>6719</td><td>力智</td><td class="num up">+1.90</td><td class="num">46.13%</td><td class="num">27,452</td><td class="num down">-438</td><td class="num">170.00</td><td class="num up">+1.49%</td></tr>
+<tr><td class="num">19</td><td>2493</td><td>揚博</td><td class="num up">+1.87</td><td class="num">37.76%</td><td class="num">46,855</td><td class="num up">+16</td><td class="num">138.50</td><td class="num up">+9.49%</td></tr>
+<tr><td class="num">20</td><td>6609</td><td>瀧澤科</td><td class="num up">+1.86</td><td class="num">58.20%</td><td class="num">9,137</td><td class="num down">-4</td><td class="num">40.60</td><td class="num up">+9.88%</td></tr>
+</tbody></table></div></section>
+<section id="holder_down">
+<h2>千張大戶持股減少（前 20 名）</h2>
+<p class="note">集保資料日期 2026-11-27（與前一週 2026-11-20 比較），每週更新一次；千張大戶指持股超過 1,000 張的股東；股東人數減少通常代表籌碼集中</p>
+<div class="table-wrap"><table><thead><tr>
+<th class="num">排名</th>
+<th>代號</th>
+<th>名稱</th>
+<th class="num">週增減(百分點)</th>
+<th class="num">千張大戶持股</th>
+<th class="num">股東人數</th>
+<th class="num">人數增減</th>
+<th class="num">收盤</th>
+<th class="num">漲跌幅</th>
+</tr></thead><tbody>
+<tr><td class="num">1</td><td>2468</td><td>華經</td><td class="num down">-5.42</td><td class="num">50.02%</td><td class="num">13,678</td><td class="num up">+1,719</td><td class="num">66.80</td><td class="num up">+7.92%</td></tr>
+<tr><td class="num">2</td><td>6456</td><td>GIS-KY</td><td class="num down">-4.62</td><td class="num">49.55%</td><td class="num">39,374</td><td class="num up">+4,043</td><td class="num">65.80</td><td class="num up">+8.94%</td></tr>
+<tr><td class="num">3</td><td>8996</td><td>高力</td><td class="num down">-4.60</td><td class="num">27.25%</td><td class="num">41,373</td><td class="num up">+338</td><td class="num">1,010.00</td><td class="num up">+9.66%</td></tr>
+<tr><td class="num">4</td><td>3006</td><td>晶豪科</td><td class="num down">-4.46</td><td class="num">32.24%</td><td class="num">76,540</td><td class="num up">+3,334</td><td class="num">202.50</td><td class="num up">+9.76%</td></tr>
+<tr><td class="num">5</td><td>4916</td><td>事欣科</td><td class="num down">-4.04</td><td class="num">29.06%</td><td class="num">71,082</td><td class="num up">+1,275</td><td class="num">109.50</td><td class="num up">+9.61%</td></tr>
+<tr><td class="num">6</td><td>3672</td><td>康聯訊</td><td class="num down">-3.71</td><td class="num">37.15%</td><td class="num">21,040</td><td class="num up">+51</td><td class="num">8.15</td><td class="num down">-0.85%</td></tr>
+<tr><td class="num">7</td><td>7767</td><td>仁大資訊</td><td class="num down">-3.67</td><td class="num">46.74%</td><td class="num">1,669</td><td class="num up">+249</td><td class="num">59.00</td><td class="num up">+1.72%</td></tr>
+<tr><td class="num">8</td><td>1802</td><td>台玻</td><td class="num down">-3.35</td><td class="num">78.40%</td><td class="num">180,627</td><td class="num up">+24,548</td><td class="num">62.00</td><td class="num up">+9.93%</td></tr>
+<tr><td class="num">9</td><td>3563</td><td>牧德</td><td class="num down">-3.32</td><td class="num">36.46%</td><td class="num">36,978</td><td class="num down">-95</td><td class="num">545.00</td><td class="num up">+8.35%</td></tr>
+<tr><td class="num">10</td><td>3163</td><td>波若威</td><td class="num down">-3.20</td><td class="num">13.10%</td><td class="num">100,582</td><td class="num up">+121</td><td class="num">391.00</td><td class="num up">+9.99%</td></tr>
+<tr><td class="num">11</td><td>2614</td><td>東森</td><td class="num down">-3.08</td><td class="num">48.32%</td><td class="num">105,257</td><td class="num up">+833</td><td class="num">11.40</td><td class="num">+0.00%</td></tr>
+<tr><td class="num">12</td><td>4716</td><td>大立</td><td class="num down">-2.99</td><td class="num">21.46%</td><td class="num">44,421</td><td class="num up">+188</td><td class="num">13.00</td><td class="num up">+1.56%</td></tr>
+<tr><td class="num">13</td><td>5285</td><td>界霖</td><td class="num down">-2.71</td><td class="num">52.19%</td><td class="num">11,753</td><td class="num down">-59</td><td class="num">64.90</td><td class="num up">+2.85%</td></tr>
+<tr><td class="num">14</td><td>6811</td><td>宏碁資訊</td><td class="num down">-2.68</td><td class="num">61.84%</td><td class="num">5,054</td><td class="num up">+33</td><td class="num">225.50</td><td class="num up">+4.40%</td></tr>
+<tr><td class="num">15</td><td>2465</td><td>麗臺</td><td class="num down">-2.66</td><td class="num">44.42%</td><td class="num">46,019</td><td class="num up">+183</td><td class="num">121.00</td><td class="num up">+10.00%</td></tr>
+<tr><td class="num">16</td><td>3693</td><td>營邦</td><td class="num down">-2.59</td><td class="num">36.19%</td><td class="num">24,848</td><td class="num up">+296</td><td class="num">500.00</td><td class="num up">+7.87%</td></tr>
+<tr><td class="num">17</td><td>5291</td><td>邑昇</td><td class="num down">-2.58</td><td class="num">18.85%</td><td class="num">4,935</td><td class="num down">-16</td><td class="num">43.80</td><td class="num up">+6.18%</td></tr>
+<tr><td class="num">18</td><td>3535</td><td>晶彩科</td><td class="num down">-2.54</td><td class="num">22.80%</td><td class="num">43,276</td><td class="num down">-79</td><td class="num">60.40</td><td class="num up">+8.44%</td></tr>
+<tr><td class="num">19</td><td>4541</td><td>晟田</td><td class="num down">-2.52</td><td class="num">24.54%</td><td class="num">44,005</td><td class="num up">+200</td><td class="num">43.70</td><td class="num up">+1.63%</td></tr>
+<tr><td class="num">20</td><td>3498</td><td>陽程</td><td class="num down">-2.46</td><td class="num">38.00%</td><td class="num">56,925</td><td class="num up">+67</td><td class="num">151.50</td><td class="num up">+7.45%</td></tr>
+</tbody></table></div></section>
+</main>
+</body>
+</html>
